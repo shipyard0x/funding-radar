@@ -52,7 +52,7 @@ th{{color:var(--mute);font-weight:500;font-size:12px}}.num{{text-align:right}}.s
 a{{color:var(--text);text-decoration:none;border-bottom:1px dotted var(--mute)}}a:hover{{color:var(--acc)}}
 .pos{{color:var(--acc)}}.neg{{color:var(--neg)}}footer{{color:var(--mute);font-size:12px}}
 </style></head><body><main>
-<h1>Funding Arb Radar</h1><div class=sub>Delta-neutral funding spreads across Hyperliquid (incl. HIP-3 stock perps), Binance, Bybit, Bitget, Gate, dYdX.
+<h1>Funding Arb Radar</h1><div class=sub>Delta-neutral funding spreads across Hyperliquid (incl. HIP-3 stock perps), Bitget, Gate and dYdX. Refreshed every 10 minutes.
 Updated {html.escape(snap['ts'])} UTC · {ok}</div>
 <div class=card style="border-color:var(--acc)"><b>New to Hyperliquid?</b> Most of these spreads have a Hyperliquid leg —
 <a href="{html.escape(R.get('HL','#'))}" target="_blank" rel="noopener sponsored">sign up with our link for a 4% fee discount</a>.</div>
