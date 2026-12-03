@@ -40,7 +40,12 @@ def render(snap: dict, R: dict | None = None) -> str:
     new = ", ".join(html.escape(f"{v}:{s}") for v, s in snap.get("new", [])) or "none this scan"
     ok = " · ".join(f"{k} {'✓' if v.startswith('ok') else '✗'}" for k, v in snap["status"].items())
     return f"""<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
-<title>Funding Arb Radar — live cross-exchange funding spreads</title><meta http-equiv=refresh content=300>
+<title>Funding Arb Radar — live cross-exchange funding spreads</title>
+<meta name=description content="Live delta-neutral funding-rate spreads across Hyperliquid, Bitget, Gate and dYdX. Refreshed every 10 minutes.">
+<meta property=og:title content="Funding Arb Radar"><meta property=og:description content="Short the high side. Long the low side. Collect the gap. Live funding spreads, every 10 min.">
+<meta property=og:image content="https://shipyard0x.github.io/funding-radar/og.png"><meta property=og:url content="https://shipyard0x.github.io/funding-radar/">
+<meta name=twitter:card content=summary_large_image><meta name=twitter:image content="https://shipyard0x.github.io/funding-radar/og.png">
+<link rel=icon href="icon.png"><meta http-equiv=refresh content=300>
 <style>
 :root{{--bg:#0b0d10;--card:#13161b;--line:#232832;--text:#e6e9ef;--mute:#8a93a3;--acc:#7cf2b0;--neg:#ff7a7a}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto}}
